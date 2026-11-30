@@ -157,6 +157,8 @@ n14220274101;restaurant;50.101361;1.446947;Chez Lorette;;;
 n14322781801;restaurant;50.184719;1.643231;Le Riva(t);;80721;2026-11-02
 n14384727601;restaurant;49.868480;2.371880;Moshi moshi;;80489;2026-11-23
 n14405693006;convenience;50.104937;1.835281;Winnie Shop;;80001;2026-11-23
+n14430222125;restaurant;50.155537;2.341854;Le Commerce de Doullens;;80253;2026-11-30
+n14430222126;restaurant;50.155311;2.343333;Al'pizza;;80253;2026-11-30
 n1528051937;fuel;50.113539;1.828059;Esso;Esso;;
 n1528623086;convenience;49.776094;1.978348;Carrefour Market;Carrefour Market;;
 n1540492120;restaurant;49.867591;2.282466;Le Comptoir du Malt;;;
@@ -353,7 +355,7 @@ n3340506867;restaurant;49.847274;2.272013;L'Aubergade;;;
 n3340506872;restaurant;49.846181;2.270505;La Bonne Auberge;;;
 n3350357080;convenience;49.887632;2.345014;Aux Halles Camon;;;
 n3350357693;restaurant;49.886935;2.344170;Auberge des Hortillonnages;;;
-n3417203958;fuel;50.107851;1.831771;Total;Total;;
+n3417203958;fuel;50.107851;1.831771;Total;TotalEnergies;;
 n3506902567;restaurant;49.893651;2.297157;Chez Julien;;;
 n3506902569;restaurant;49.893491;2.297077;Les 3 Cailloux;;;
 n3533382193;restaurant;50.035570;2.320723;My Dwich;;;
@@ -379,7 +381,6 @@ n3791343619;convenience;49.886925;2.283029;Alimentation générale;;;
 n3795140957;convenience;49.906877;2.285521;Épicerie Saint-Maurice;;;
 n3864696381;convenience;49.816168;2.803523;Carrefour Market;Carrefour Market;;
 n3894616835;restaurant;49.930757;2.274320;Dailycieux;;;
-n3926061857;restaurant;49.890692;2.303639;Côté Fringale;;;
 n393432531;fuel;49.907951;2.318087;Esso Express;Esso Express;;
 n4012421179;convenience;50.038893;3.017995;Fatoux Rémi;;;
 n4126636902;convenience;50.271025;1.672002;Délices et Saveurs;;;
@@ -463,7 +464,7 @@ n5041804886;restaurant;50.186123;1.640031;Sel et Sucre;;;
 n5041804889;restaurant;50.184833;1.643734;Restaurant du Port et des Bains;;;
 n5041804894;restaurant;50.182728;1.643396;L'Embarcadère;;;
 n5041804895;restaurant;50.179398;1.644911;Le Nautic;;;
-n5041849806;convenience;50.108458;1.837821;Rapid'Market;;;
+n5041849806;convenience;50.108434;1.837748;Rapid'Market;;;
 n5041849814;restaurant;50.104411;1.829469;Le Kashmir;;;
 n5041849817;restaurant;50.102792;1.825380;Kiyomi Sushi;;;
 n5041849819;restaurant;50.102544;1.825127;Chez Amandine;;;
@@ -549,7 +550,6 @@ n6416702269;convenience;49.893214;2.295062;La Boîte à Bio;;;
 n6423928547;restaurant;50.133636;1.946586;Esprit Passion Du Goût;;;
 n6426772370;convenience;50.128549;1.939342;Intermarché Contact;Intermarché Contact;;
 n6485907358;convenience;50.167672;1.754773;;;;
-n6517896481;restaurant;50.097925;1.866216;L'Usine;;;
 n653583471;restaurant;49.867508;2.372148;Volfoni;Volfoni;;
 n6617563940;restaurant;50.348251;1.745753;L'auberge des contrebandiers;;;
 n6617563943;restaurant;50.216312;1.628146;Auberge de la Marine;;;
@@ -649,7 +649,6 @@ n9566428595;restaurant;49.883923;2.323280;La Clef Des Champs;;;
 n9580649497;convenience;50.107632;1.836026;Carrefour Express;Carrefour Express;;
 n9596938028;restaurant;50.044048;2.667021;Auberge de la vallée d'Ancre;;;
 n9676787142;restaurant;50.141594;1.871161;La Drucatière;;;
-n9689646501;restaurant;49.993524;1.543510;La Barguerite;;;
 n9724899883;restaurant;49.791112;1.991926;Ch'tio Bonheur;;;
 n9725407462;restaurant;49.774178;1.982526;Pizza Roma;;;
 n9758165910;restaurant;50.104560;1.834925;Le Croquembouche;;;
@@ -722,7 +721,6 @@ w294500797;restaurant;50.215002;1.565541;La Pointe du Hourdel;;;
 w294546379;restaurant;50.176031;1.578378;;;;
 w295064810;restaurant;50.078215;1.994902;Les Tisons;;;
 w303507050;restaurant;50.155164;2.341158;;;;
-w303507057;restaurant;50.155495;2.341896;Le Commerce de Doullens;;;
 w314288664;convenience;50.211166;1.778703;Carrefour Contact;Carrefour Contact;;
 w320557986;restaurant;50.035791;2.460758;Le Picardy Team;;;
 w325158134;fuel;49.982891;1.562343;Intermarché;Intermarché;;
@@ -733,6 +731,7 @@ w329717275;fuel;49.786559;2.469942;;Total;;
 w331507145;convenience;50.066766;1.385553;L'Epicerie de Jeannot;;;
 w331650094;convenience;50.096033;1.460727;Carrefour Contact;Carrefour Contact;;
 w331666358;restaurant;50.105521;1.450134;L'Horizon;;;
+w331712706;convenience;50.045648;1.526288;Carrefour Contact;Carrefour Contact;80235;2026-11-30
 w332905311;fuel;49.842266;1.778142;;Carrefour;;
 w338595155;fuel;49.939163;1.624354;Intermarché Super;Intermarché;;
 w366866803;convenience;49.890427;2.308026;Monop'station;monop'station;;
