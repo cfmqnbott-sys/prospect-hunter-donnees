@@ -7,6 +7,9 @@ commerce;50.155537;2.341854;restaurant;Le Commerce de Doullens;;;n14430222125;80
 commerce;50.155311;2.343333;restaurant;Al'pizza;;;n14430222126;80253;2026-11-30
 commerce;49.928996;2.933966;restaurant;Le central;;;n14443317106;80620;2026-12-14
 commerce;50.218629;1.624870;fuel;Carrefour Contact;Carrefour Contact;;n14458715629;80228;2026-12-14
+commerce;50.135880;2.158129;fuel;Total Energie;;;n14519667901;80086;2026-12-28
+commerce;49.930899;2.937676;restaurant;Pasta'Pizz;;;n14525976386;80620;2026-12-28
+commerce;49.707778;2.775650;fuel;Intermarché;Intermarché;;n14527934942;80685;2026-12-28
 commerce;50.060732;1.608099;restaurant;Au Délice;;;n2440198020;80308;2026-12-14
 commerce;50.073588;1.593170;restaurant;Le Vol au Vent;;;n2446322478;80597;2026-12-14
 commerce;50.104434;1.833541;restaurant;Crustum;;;n2600040588;80001;2026-11-23
@@ -39,3 +42,5 @@ lotissement;50.116857;2.340015;;Rue des Tisserands;Beauval;58;80071|rue des tiss
 lotissement;50.070375;2.323601;;Rue de la Vicogne;Beauval;3;80071|rue de la vicogne;80071;2026-12-07
 lotissement;50.104485;1.522539;;Rue Nicole et Jean DAZY;Bourseville;79;80124|rue nicole et jean dazy;80124;2026-12-14
 lotissement;49.983941;2.923147;;Rue d’Allaines;Bouchavesnes-Bergen;5;80115|rue d’allaines;80115;2026-12-21
+lotissement;49.857456;2.531440;;Chaussée du Val de Somme (projet);Villers-Bretonneux;5;80799|chaussee du val de somme (projet);80799;2026-12-28
+lotissement;49.819752;2.706468;;Square Saint-Omer;Rosières-en-Santerre;10;80680|square saint-omer;80680;2026-12-28

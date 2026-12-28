@@ -2,7 +2,7 @@ n10010975463;restaurant;50.189441;1.611457;La Table du Cap;;;
 n10013085027;restaurant;50.322999;1.549254;Le Tiki;;;
 n10013120769;restaurant;50.323208;1.549496;Les Pizzas de Lynn;;;
 n10013200905;restaurant;50.323276;1.547501;Ô Pilou;;;
-n10013202922;restaurant;50.323182;1.548141;L'Exploreur;;;
+n10013202922;restaurant;50.323182;1.548141;Le Lambi;;;
 n10013204723;restaurant;50.323323;1.547205;Le Nautilus;;;
 n10013236788;restaurant;50.323570;1.546828;Jules;;;
 n10024616630;restaurant;49.909286;2.512178;Presto Pizza Corbie;;;
@@ -89,7 +89,6 @@ n13059617488;restaurant;49.937831;2.787344;Domaine des Ptits Bouchons;;;
 n13062342395;restaurant;49.942970;2.818526;La Sarcelle;;;
 n13076355912;restaurant;49.875437;2.277819;L'Épicerie Italienne;;;
 n13077793488;convenience;50.197674;1.517090;;;;
-n13089517135;restaurant;50.129500;1.663187;Le bistrot de Mons-Boubert;;;
 n13092572408;restaurant;49.981932;2.065937;Hôtel Restaurant du Canard;;;
 n13093077978;restaurant;50.065149;1.536757;;;;
 n13093876206;convenience;49.901396;2.448418;Daours Top Market;;;
@@ -161,6 +160,9 @@ n14430222125;restaurant;50.155537;2.341854;Le Commerce de Doullens;;80253;2026-1
 n14430222126;restaurant;50.155311;2.343333;Al'pizza;;80253;2026-11-30
 n14443317106;restaurant;49.928996;2.933966;Le central;;80620;2026-12-14
 n14458715629;fuel;50.218629;1.624870;Carrefour Contact;Carrefour Contact;80228;2026-12-14
+n14519667901;fuel;50.135880;2.158129;Total Energie;;80086;2026-12-28
+n14525976386;restaurant;49.930899;2.937676;Pasta'Pizz;;80620;2026-12-28
+n14527934942;fuel;49.707778;2.775650;Intermarché;Intermarché;80685;2026-12-28
 n1528051937;fuel;50.113539;1.828059;Esso;Esso;;
 n1528623086;convenience;49.776094;1.978348;Carrefour Market;Carrefour Market;;
 n1540492120;restaurant;49.867591;2.282466;Le Comptoir du Malt;;;
@@ -460,7 +462,6 @@ n5041804885;restaurant;50.186141;1.640292;À l'Ardoise;;;
 n5041804886;restaurant;50.186123;1.640031;Sel et Sucre;;;
 n5041804889;restaurant;50.184833;1.643734;Restaurant du Port et des Bains;;;
 n5041804894;restaurant;50.182728;1.643396;L'Embarcadère;;;
-n5041804895;restaurant;50.179398;1.644911;Le Nautic;;;
 n5041849806;convenience;50.108434;1.837748;Rapid'Market;;;
 n5041849814;restaurant;50.104411;1.829469;Le Kashmir;;;
 n5041849817;restaurant;50.102792;1.825380;Kiyomi Sushi;;;
@@ -609,7 +610,7 @@ n8190204896;fuel;49.869382;2.379942;Station GNV;TotalEnergies;;
 n8210386644;restaurant;49.896666;2.301422;Pepper Grill;;;
 n8230965693;restaurant;49.895101;2.298849;Détente attitude dans l'assiette;;;
 n8371742872;restaurant;50.026901;1.767000;La source;;;
-n8371742873;restaurant;50.025267;1.751069;La marmite Huppinoise;;;
+n8371742873;restaurant;50.025267;1.751069;La marmitte Huppinoise;;;
 n8425099196;restaurant;49.891415;2.300176;Petits délices entre amis;;;
 n8461756300;restaurant;50.008773;2.666808;Le Kiosque à Pizzas;;;
 n8533162679;fuel;49.750463;2.359088;Intermarché;Intermarché;;
@@ -710,7 +711,6 @@ w291693898;restaurant;50.186433;1.638656;Le Bistrot de Saint-Val;;;
 w294053125;fuel;49.989681;2.260193;Netto;Netto;;
 w294397803;fuel;50.009580;2.003340;Carrefour;Carrefour;;
 w294500797;restaurant;50.215002;1.565541;La Pointe du Hourdel;;;
-w295064810;restaurant;50.078215;1.994902;Les Tisons;;;
 w303507050;restaurant;50.155164;2.341158;;;;
 w314288664;convenience;50.211166;1.778703;Carrefour Contact;Carrefour Contact;;
 w320557986;restaurant;50.035791;2.460758;Le Picardy Team;;;
@@ -730,7 +730,6 @@ w383595863;restaurant;49.858632;2.274363;Fine Bouche;;;
 w384315877;restaurant;49.731955;2.867895;Atzaro Restaurant;;;
 w414428001;fuel;50.129746;2.172452;Coccinelle;;;
 w43395833;restaurant;49.707817;2.766079;Routier;;;
-w43546073;fuel;49.707789;2.775593;Intermarché;Intermarché;;
 w440486806;fuel;49.936084;2.260310;AS 24;AS 24;;
 w441153435;restaurant;49.921279;2.963985;L'Européen;;;
 w454252206;fuel;49.765037;2.924490;Total;Total;;
